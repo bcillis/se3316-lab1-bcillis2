@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #EA99A4;
+}
+
+.orchid-list {
+    list-style-type: none;  /* Remove default bullets */
+    padding: 0;
+}
+
+.orchid-item {
+    background-color: #ADD8E6;
+    border: 2px solid #EA99A4;
+    margin-bottom: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.orchid-item img {
+    width: 100px;  
+    height: auto;
+}
+
+.orchid-item p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.orchid-item a {
+    color: #2196F3;
+    text-decoration: none;
+}
+
+.orchid-item a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
+
+.popup {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    z-index: 1000;
+}
+
+.close {
+    cursor: pointer;
+    float: right;
+    font-size: 20px;
+}
+

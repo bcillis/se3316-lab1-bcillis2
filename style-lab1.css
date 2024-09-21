@@ -43,6 +43,8 @@ h1 {
     text-decoration: underline;
 }
 
+
+/* hide the pop up until activated */
 .hidden {
     display: none;
 }

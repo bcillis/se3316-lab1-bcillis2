@@ -1,4 +1,4 @@
-// Array of orchid names and locations
+// Array of orchid names and locations (provinces)
 const orchids = [
     {
         name: "Amerorchis rotundifolia",
